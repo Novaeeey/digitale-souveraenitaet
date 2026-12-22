@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "language": "de-DE",
-  "sourceBasis": "LiMux_SH_Hintergrundpaper_Endfassung_geprueft.docx – Literaturverzeichnis",
-  "researchAsOf": "2026-12-17",
-  "citationPolicy": "APA-7-orientierte Autor-Jahr-Kurzbelege; deutsche Schreibweise o. D.; Jahresbuchstaben für gleichlautende Autor-Jahr-Kombinationen in dieser Registry konsistent neu vergeben. Q-IDs bleiben identisch zur Word-Endfassung. Die Vollbelege sind aus der Endfassung übernommen und leicht vereinheitlicht, keine unabhängig geprüfte oder vollständig APA-7-formatierte Neu-Bibliografie. Bei Abkürzungen den ausgeschriebenen firstCitation bei erster Nennung oder im Quellen-Popover verwenden. Seitenzahlen stehen am konkreten Beleg, nicht am allgemeinen Kurzbeleg. URLs aus dem Paper; Trackingparameter entfernt, Funktions-/Versionsparameter und PDF-Seitenanker erhalten. Erreichbarkeit nicht erneut live geprüft.",
-  "sourceCount": 58,
+  "sourceBasis": "LiMux_SH_Hintergrundpaper_Aktualisiert_2026-12-22.docx – Literaturverzeichnis; Q60–Q64 aus LiMux_SH_Hintergrundpaper_Endfassung_geprueft.docx",
+  "researchAsOf": "2026-12-22",
+  "citationPolicy": "APA-7-orientierte Autor-Jahr-Kurzbelege; deutsche Schreibweise o. D.; Jahresbuchstaben für gleichlautende Autor-Jahr-Kombinationen in dieser Registry konsistent neu vergeben. Q-IDs folgen dem aktualisierten Hintergrundpaper vom 22.12.2026. Dort sind Q56–Q59 neu vergeben (Expertenauskunft, zwei Foliensätze, Original-Whitepaper); die bis 17.12.2026 unter Q56–Q59 geführten Quellen stehen unverändert als Q61–Q64 im Register, die Zuordnung nennt der jeweilige Hinweis. Q60 ist im aktualisierten Paper nicht mehr enthalten und bleibt als Beleg der App erhalten. Neue Jahresbuchstaben wurden angehängt, bestehende nicht geändert. Zugriffshinweise des aktualisierten Papers stehen im Hinweis der jeweiligen Quelle. Die Vollbelege sind aus der Endfassung bzw. der aktualisierten Fassung übernommen und leicht vereinheitlicht, keine unabhängig geprüfte oder vollständig APA-7-formatierte Neu-Bibliografie. Bei Abkürzungen den ausgeschriebenen firstCitation bei erster Nennung oder im Quellen-Popover verwenden. Seitenzahlen stehen am konkreten Beleg, nicht am allgemeinen Kurzbeleg. URLs aus dem Paper, Q56–Q59 ohne URL, weil nicht öffentlich; Trackingparameter entfernt, Funktions-/Versionsparameter und PDF-Seitenanker erhalten. Erreichbarkeit nicht erneut live geprüft.",
+  "sourceCount": 65,
   "sources": [
     {
       "id": "Q01",
@@ -25,7 +25,7 @@
       ],
       "shortCitation": "(EDPS, 2024)",
       "firstCitation": "(European Data Protection Supervisor [EDPS], 2024)",
-      "note": ""
+      "note": "Zugriff laut aktualisiertem Paper: Pressemitteilung; Suchauszug und EDPS-Newsletter geprüft."
     },
     {
       "id": "Q03",
@@ -67,7 +67,7 @@
       ],
       "shortCitation": "(FSFE, o. D.)",
       "firstCitation": "(Free Software Foundation Europe [FSFE], o. D.)",
-      "note": ""
+      "note": "Zugriff laut aktualisiertem Paper: Originalseite geprüft."
     },
     {
       "id": "Q29",
@@ -78,7 +78,7 @@
       ],
       "shortCitation": "(OSI, 2007)",
       "firstCitation": "(Open Source Initiative [OSI], 2007)",
-      "note": ""
+      "note": "Zugriff laut aktualisiertem Paper: Originalseite geprüft."
     },
     {
       "id": "Q30",
@@ -88,7 +88,7 @@
         "https://logging.apache.org/security.html"
       ],
       "shortCitation": "(Apache Logging Services, o. D.)",
-      "note": ""
+      "note": "Zugriff laut aktualisiertem Paper: Originaldokumentation geprüft."
     },
     {
       "id": "Q06",
@@ -108,7 +108,7 @@
         "https://interoperable-europe.ec.europa.eu/de/node/135077"
       ],
       "shortCitation": "(Gerloff, 2008)",
-      "note": "Historische Fallstudie; nicht durchgängig im Volltext unabhängig überprüft."
+      "note": "Historische Fallstudie; nicht durchgängig im Volltext unabhängig überprüft. Zugriff laut aktualisiertem Paper: Indexierte Textabschnitte geprüft; direkter Abruf nicht möglich."
     },
     {
       "id": "Q08",
@@ -128,7 +128,7 @@
         "https://ru.muenchen.de/pdf/2017/ru-2017-11-24.pdf#page=3"
       ],
       "shortCitation": "(Landeshauptstadt München, 2017b)",
-      "note": ""
+      "note": "Zugriff laut aktualisiertem Paper: Original-PDF geprüft."
     },
     {
       "id": "Q09",
@@ -138,7 +138,7 @@
         "https://dl.ifip.org/db/conf/oss/oss2008/Dobusch08.pdf"
       ],
       "shortCitation": "(Dobusch, 2008b)",
-      "note": "Nicht durchgängig im Volltext unabhängig überprüft."
+      "note": "Nicht durchgängig im Volltext unabhängig überprüft. Zugriff laut aktualisiertem Paper: Indexierte Textabschnitte; Herausgeber über Springer geprüft."
     },
     {
       "id": "Q10",
@@ -188,7 +188,7 @@
         "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2025/cds/250625_open-source-program-office"
       ],
       "shortCitation": "(Land Schleswig-Holstein, 2025c)",
-      "note": ""
+      "note": "Zugriff laut aktualisiertem Paper: Pressemitteilung, Originalseite geprüft."
     },
     {
       "id": "Q16",
@@ -198,7 +198,7 @@
         "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2025/cds/251006_cds_ox"
       ],
       "shortCitation": "(Land Schleswig-Holstein, 2025d)",
-      "note": ""
+      "note": "Zugriff laut aktualisiertem Paper: Pressemitteilung, Originalseite geprüft."
     },
     {
       "id": "Q14",
@@ -219,7 +219,7 @@
         "https://e-lissh.landtag.ltsh.de/infothek/wahl20/drucks/03600/drucksache-20-03678.pdf"
       ],
       "shortCitation": "(Schleswig-Holsteinischer Landtag, 2025d)",
-      "note": "Parlamentarische Antwort; 4.023.800 € sind spezifische Ausgaben, keine Gesamtkosten. Langfristige Einsparung ist eine Wirtschaftlichkeitshypothese."
+      "note": "Parlamentarische Antwort; 4.023.800 € sind spezifische Ausgaben, keine Gesamtkosten. Langfristige Einsparung ist eine Wirtschaftlichkeitshypothese. Zugriff laut aktualisiertem Paper: Original-PDF geprüft."
     },
     {
       "id": "Q15",
@@ -229,7 +229,27 @@
         "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2026/cds/260919_cds_linux_stk"
       ],
       "shortCitation": "(Land Schleswig-Holstein, 2026f)",
-      "note": "Mehr als 200 Beschäftigte und rund 20 Arbeitsplätze beziehen sich auf die Staatskanzlei, nicht das Land insgesamt."
+      "note": "Mehr als 200 Beschäftigte und rund 20 Arbeitsplätze beziehen sich auf die Staatskanzlei, nicht das Land insgesamt. Zugriff laut aktualisiertem Paper: Pressemitteilung; Suchauszug und Quellenkatalog."
+    },
+    {
+      "id": "Q18",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "Land Schleswig-Holstein. (2026, 5. November). Frei. Offen. Unabhängig. [Vorstellung der Studie Fokus Mensch].",
+      "urls": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2026/IV/261105_cds_landesvertretung"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2026h)",
+      "note": "Im aktualisierten Paper im Literaturverzeichnis geführt, im Text nicht einzeln belegt. Zugriff laut aktualisiertem Paper: Suchauszug."
+    },
+    {
+      "id": "Q18a",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "SAT.1 Regional. (2026, Oktober). 49 Prozent sehen Open Source in Landesverwaltung positiv [Bericht zur Befragung].",
+      "urls": [
+        "https://www.sat1regional.de/artikel/49-prozent-sehen-open-source-in-landesverwaltung-positiv"
+      ],
+      "shortCitation": "(SAT.1 Regional, 2026)",
+      "note": "Im aktualisierten Paper im Literaturverzeichnis geführt, im Text nicht einzeln belegt. Zugriff laut aktualisiertem Paper: Suchauszug."
     },
     {
       "id": "Q21",
@@ -239,7 +259,7 @@
         "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2026/cds/260707_abloesung_microsoft_access"
       ],
       "shortCitation": "(Land Schleswig-Holstein, 2026c)",
-      "note": ""
+      "note": "Zugriff laut aktualisiertem Paper: Pressemitteilung, Originalseite geprüft."
     },
     {
       "id": "Q21a",
@@ -249,7 +269,7 @@
         "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2026/cds/260811_viakom_cds"
       ],
       "shortCitation": "(Land Schleswig-Holstein, 2026d)",
-      "note": ""
+      "note": "Zugriff laut aktualisiertem Paper: Pressemitteilung; Suchauszug."
     },
     {
       "id": "Q17",
@@ -259,7 +279,7 @@
         "https://gitlab.opencode.de/sh"
       ],
       "shortCitation": "(OpenCoDE, o. D.)",
-      "note": "Gruppenübersicht; kein Nachweis vollständiger interner Entwicklung oder tatsächlicher Nachnutzung."
+      "note": "Gruppenübersicht; kein Nachweis vollständiger interner Entwicklung oder tatsächlicher Nachnutzung. Zugriff laut aktualisiertem Paper: GitLab-Gruppenübersicht geprüft; Einzelrepositories nicht ausgewertet."
     },
     {
       "id": "Q27",
@@ -272,6 +292,16 @@
       "note": ""
     },
     {
+      "id": "Q19",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "NDR. (2025, 15. August). Neue Software für die Landesverwaltung: GdP in SH besorgt.",
+      "urls": [
+        "https://www.ndr.de/nachrichten/schleswig-holstein/neue-software-fuer-die-landesverwaltung-gdp-in-sh-besorgt,digitalstrategie-110.html"
+      ],
+      "shortCitation": "(NDR, 2025)",
+      "note": "Im aktualisierten Paper im Literaturverzeichnis geführt, im Text nicht einzeln belegt. Zugriff laut aktualisiertem Paper: Suchauszug."
+    },
+    {
       "id": "Q19a",
       "category": "Fallstudie Schleswig-Holstein",
       "reference": "Schmidt, A. (2025, 8. Oktober; aktualisierter Stand). Open Source beim Land kommt voran – weiter Kritik von der Justiz. NDR.",
@@ -279,7 +309,7 @@
         "https://www.ndr.de/nachrichten/schleswig-holstein/open-source-beim-land-kommt-voran-weiter-kritik-von-der-justiz,opensource-118.html"
       ],
       "shortCitation": "(Schmidt, 2025)",
-      "note": "Nicht durchgängig im Volltext unabhängig überprüft."
+      "note": "Nicht durchgängig im Volltext unabhängig überprüft. Zugriff laut aktualisiertem Paper: Indexierter Artikeltext; direkter Abruf nicht möglich."
     },
     {
       "id": "Q31",
@@ -289,7 +319,7 @@
         "https://www.gdp.de/schleswig-holstein/de/stories/2025/08/digitalstrategie-sorgt-fuer-umsetzungschaos"
       ],
       "shortCitation": "(Gewerkschaft der Polizei Schleswig-Holstein, 2025)",
-      "note": "Datum aus der Endfassung übernommen (14. August 2025); im früheren Faktencheck abweichende Angabe, keine erneute Verifikation bei der Registry-Erstellung. GdP-Aussagen als solche kennzeichnen."
+      "note": "Datum aus der Endfassung übernommen (14. August 2025); im früheren Faktencheck abweichende Angabe, keine erneute Verifikation bei der Registry-Erstellung. GdP-Aussagen als solche kennzeichnen. Zugriff laut aktualisiertem Paper: Originalmitteilung geprüft."
     },
     {
       "id": "Q32",
@@ -299,7 +329,7 @@
         "https://www.kn-online.de/schleswig-holstein/open-source-statt-microsoft-schleswig-holstein-spart-millionen-G7SUXTH42BBE3FGJC7VQQU4LTA.html"
       ],
       "shortCitation": "(Bickel, 2025)",
-      "note": "Nicht durchgängig im Volltext unabhängig überprüft; zeitliche Einordnung der Lizenzersparnis als Medienangabe."
+      "note": "Nicht durchgängig im Volltext unabhängig überprüft; zeitliche Einordnung der Lizenzersparnis als Medienangabe. Zugriff laut aktualisiertem Paper: Artikel geprüft."
     },
     {
       "id": "Q33",
@@ -309,7 +339,7 @@
         "https://opentalk.eu/en/news/how-open-source-being-accepted-schleswig-holstein"
       ],
       "shortCitation": "(OpenTalk, 2026)",
-      "note": "Mitteilung eines beteiligten Unternehmens; vollständiger Bericht der Befragung nicht ausgewertet. 74 % nur als konkret zugeschriebene Angabe."
+      "note": "Mitteilung eines beteiligten Unternehmens. Die Befragungsergebnisse sind inzwischen im Original-Whitepaper (Q59) ausgewertet. Zugriff laut aktualisiertem Paper: Indexierter Artikeltext geprüft."
     },
     {
       "id": "Q34",
@@ -320,7 +350,7 @@
       ],
       "shortCitation": "(dpa, 2026)",
       "firstCitation": "(Deutsche Presse-Agentur [dpa], 2026)",
-      "note": "Medienbericht zur Befragung; keine unabhängige Prüfung der Stichprobe."
+      "note": "Medienbericht zur Befragung; keine unabhängige Prüfung der Stichprobe. Zugriff laut aktualisiertem Paper: Indexierter Bericht, direkter Abruf nicht möglich."
     },
     {
       "id": "Q35",
@@ -330,7 +360,7 @@
         "https://www.move-online.de/k21-meldungen/open-source-gemeinsam-voranbringen/"
       ],
       "shortCitation": "(move-online, 2026)",
-      "note": "Zum 6. November 2026 war der vollständige Studienbericht laut Quelle nicht öffentlich zugänglich."
+      "note": "Zum 6. November 2026 war der vollständige Studienbericht laut Quelle nicht öffentlich zugänglich; das Whitepaper liegt inzwischen als Q59 vor. Zugriff laut aktualisiertem Paper: Indexierter Artikeltext; direkter Abruf nicht möglich."
     },
     {
       "id": "Q22",
@@ -340,7 +370,7 @@
         "https://www.dimiter.eu/Publications_files/OSS%20adoption%2015.html"
       ],
       "shortCitation": "(Van Loon & Toshkov, 2015)",
-      "note": "Im Paper anhand der Ergebniszusammenfassung ausgewertet."
+      "note": "Im Paper anhand der Ergebniszusammenfassung ausgewertet. Zugriff laut aktualisiertem Paper: Abstract auf Autorenwebsite geprüft."
     },
     {
       "id": "Q36",
@@ -351,7 +381,7 @@
         "https://www.umwelt-online.de/regelwerk/allgemei/laender/sh/z22_0285.htm"
       ],
       "shortCitation": "(Land Schleswig-Holstein, 2022a)",
-      "note": "Historischer Rechtsstand 2022; kein Nachweis des Rechtsstands Ende 2026. Alternativfundstelle aus Paper."
+      "note": "Historischer Rechtsstand 2022; kein Nachweis des Rechtsstands Ende 2026. Alternativfundstelle aus Paper. Zugriff laut aktualisiertem Paper: PDF-Text geprüft; Seitenbild nicht abrufbar."
     },
     {
       "id": "Q37",
@@ -361,7 +391,7 @@
         "https://www.cdu-sh.de/sites/www.cdu-sh.de/files/koalitionsvertrag_2022-2027_.pdf#page=217"
       ],
       "shortCitation": "(CDU Schleswig-Holstein & Bündnis 90/Die Grünen Schleswig-Holstein, 2022)",
-      "note": "Nicht durchgängig im Volltext unabhängig überprüft."
+      "note": "Nicht durchgängig im Volltext unabhängig überprüft. Zugriff laut aktualisiertem Paper: Indexierte Auszüge."
     },
     {
       "id": "Q38",
@@ -382,7 +412,7 @@
         "https://interoperable-europe.ec.europa.eu/sites/default/files/document/2016-04/accenture_munchen.pdf"
       ],
       "shortCitation": "(Accenture, 2016)",
-      "note": "Zwischenbericht, kein Abschlussgutachten; nicht durchgängig im Volltext unabhängig überprüft."
+      "note": "Zwischenbericht, kein Abschlussgutachten; nicht durchgängig im Volltext unabhängig überprüft. Zugriff laut aktualisiertem Paper: PDF-Text der relevanten Abschnitte geprüft; Seitenbilder nicht abrufbar."
     },
     {
       "id": "Q40",
@@ -392,7 +422,7 @@
         "https://transparenz.schleswig-holstein.de/dataset/191f123e-f2cd-4316-a4ad-7d4dc70ad6fb/resource/5a18d098-adc8-49f5-ae8c-ab75d2f53e6e/download/cio-rv_standardrollen-itsh_v-2-0_20200301_barfrei_red5675053063867000137.pdf"
       ],
       "shortCitation": "(Landesregierung Schleswig-Holstein, Zentrales IT-Management SH, 2020)",
-      "note": ""
+      "note": "Zugriff laut aktualisiertem Paper: PDF-Text geprüft; Seitenbild nicht abrufbar."
     },
     {
       "id": "Q41",
@@ -402,17 +432,17 @@
         "https://www.schleswig-holstein.de/DE/landesregierung/themen/digitalisierung/linux-plus1/Kontakt"
       ],
       "shortCitation": "(Land Schleswig-Holstein, 2023b)",
-      "note": ""
+      "note": "Zugriff laut aktualisiertem Paper: Originalseite geprüft."
     },
     {
       "id": "Q42",
       "category": "Vergleichende Analyse: Politik, Governance und Transformation",
-      "reference": "Land Schleswig-Holstein. (2023a, September). Digitalstrategie Schleswig-Holstein (Kap. 5.1–5.2).",
+      "reference": "Land Schleswig-Holstein. (2026). Digitalstrategie Schleswig-Holstein, S. 18–21, Steuerung der Digitalisierung.",
       "urls": [
         "https://www.schleswig-holstein.de/DE/landesregierung/themen/digitalisierung/digitalisierung-zukunftsthema/Digitale-Verwaltung/digitalstrategie/_documents/digitalstrategie_barrierefrei.pdf?__blob=publicationFile&v=4"
       ],
-      "shortCitation": "(Land Schleswig-Holstein, 2023a)",
-      "note": "Strategie 2023 laut Endfassung; URL mit Funktions-/Versionsparametern belassen. Nicht mit Q59 verwechseln."
+      "shortCitation": "(Land Schleswig-Holstein, 2026i)",
+      "note": "Im aktualisierten Paper als Digitalstrategie 2026 datiert und mit S. 18–21 belegt; die Endfassung führte dieselbe URL als Strategie von September 2023, Kap. 5.1–5.2. URL mit Funktions-/Versionsparametern belassen. Ob Q42 und Q64 dieselbe Strategie in unterschiedlichen Fassungen sind, wurde nicht geprüft. Zugriff laut aktualisiertem Paper: PDF-Text geprüft; Seitenbilder nicht abrufbar."
     },
     {
       "id": "Q43",
@@ -422,7 +452,7 @@
         "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2026/cds/260319_digitalisierungsbeschleunigungsgesetz"
       ],
       "shortCitation": "(Land Schleswig-Holstein, 2026b)",
-      "note": "Gesetzesvorhaben, nicht geltendes Recht."
+      "note": "Gesetzesvorhaben, nicht geltendes Recht. Zugriff laut aktualisiertem Paper: Späterer Rechtsstand nicht abschließend verifiziert."
     },
     {
       "id": "Q44",
@@ -432,7 +462,7 @@
         "https://www.schleswig-holstein.de/mm/downloads/LinuxArbeitsplatz/ZIT_LINUX_Studie_2022_WEB_barrierefrei.pdf"
       ],
       "shortCitation": "(Land Schleswig-Holstein, 2022b)",
-      "note": "Nicht durchgängig im Volltext unabhängig überprüft; Empfehlungen und Zielarchitektur, keine Erfolgsevaluation."
+      "note": "Nicht durchgängig im Volltext unabhängig überprüft; Empfehlungen und Zielarchitektur, keine Erfolgsevaluation. Zugriff laut aktualisiertem Paper: PDF-Text, Seitenbildabruf fehlgeschlagen."
     },
     {
       "id": "Q45",
@@ -443,7 +473,7 @@
         "https://e-lissh.landtag.ltsh.de/infothek/wahl20/drucks/03600/drucksache-20-03628.pdf"
       ],
       "shortCitation": "(Schleswig-Holsteinischer Landtag, 2025b)",
-      "note": "Parlamentarische Antwort und beigefügter Dataport-Abschlussbericht. Seitenangabe zur Anlage separat kennzeichnen."
+      "note": "Parlamentarische Antwort und beigefügter Dataport-Abschlussbericht. Seitenangabe zur Anlage separat kennzeichnen. Zugriff laut aktualisiertem Paper: PDF-Text, Seitenbilder der Anlage S. 1 und 3 geprüft."
     },
     {
       "id": "Q46",
@@ -454,7 +484,7 @@
         "https://e-lissh.landtag.ltsh.de/infothek/wahl20/umdrucke/05100/umdruck-20-05107.pdf"
       ],
       "shortCitation": "(Schleswig-Holsteinischer Landtag, 2025a)",
-      "note": "Parlamentarische Unterlage; keine externe Veröffentlichung von Bürgerdaten belegt."
+      "note": "Parlamentarische Unterlage; keine externe Veröffentlichung von Bürgerdaten belegt. Zugriff laut aktualisiertem Paper: PDF-Text."
     },
     {
       "id": "Q47",
@@ -464,7 +494,7 @@
         "https://doi.org/10.1007/s12599-026-01006-z"
       ],
       "shortCitation": "(Brenner et al., 2026)",
-      "note": "Interview mit Minister und Bundeswehrgeneral; für SH relevante Aussagen von Schrödter, keine unabhängige Projektevaluation."
+      "note": "Interview mit Minister und Bundeswehrgeneral; für SH relevante Aussagen von Schrödter, keine unabhängige Projektevaluation. Zugriff laut aktualisiertem Paper: Interviewaussagen sind keine unabhängige Wirkungsevaluation."
     },
     {
       "id": "Q48",
@@ -474,7 +504,7 @@
         "https://www.schleswig-holstein.de/DE/landesregierung/themen/digitalisierung/linux-plus1/Projekt/projekte"
       ],
       "shortCitation": "(Land Schleswig-Holstein, 2024)",
-      "note": ""
+      "note": "Zugriff laut aktualisiertem Paper: Originalseite."
     },
     {
       "id": "Q49",
@@ -485,7 +515,7 @@
         "https://www.muni.cz/en/research/publications/1202159"
       ],
       "shortCitation": "(Rossi et al., 2012)",
-      "note": "Im Paper anhand der Ergebniszusammenfassung ausgewertet."
+      "note": "Im Paper anhand der Ergebniszusammenfassung ausgewertet. Zugriff laut aktualisiertem Paper: Abstract; Volltext nicht ausgewertet."
     },
     {
       "id": "Q50",
@@ -495,7 +525,7 @@
         "https://opensaar.de/wp-content/uploads/Fritzlar-Huber-Rudl-2012-Open-Source-im-Public-Sector-192S.pdf"
       ],
       "shortCitation": "(Rojas & Polzer, 2012)",
-      "note": "Sekundärwiedergabe der Unilog-Studie (Original nicht verfügbar); historische Prognosen, keine Ist-Kosten."
+      "note": "Sekundärwiedergabe der Unilog-Studie (Original nicht verfügbar); historische Prognosen, keine Ist-Kosten. Zugriff laut aktualisiertem Paper: PDF-Text, Tabellen 2–3; Seitenbildabruf fehlgeschlagen."
     },
     {
       "id": "Q51",
@@ -505,7 +535,7 @@
         "https://www.wiwiss.fu-berlin.de/forschung/pfadkolleg/Archiv/_NEU_Veranstaltungen/konferenzen/conference2008/conference_papers/Dobusch.pdf"
       ],
       "shortCitation": "(Dobusch, 2008a)",
-      "note": ""
+      "note": "Zugriff laut aktualisiertem Paper: PDF-Text, Seitenbildabruf fehlgeschlagen; bibliografischer Titel vor endgültiger Aufnahme zu prüfen."
     },
     {
       "id": "Q52",
@@ -516,7 +546,7 @@
         "https://e-lissh.landtag.ltsh.de/infothek/wahl20/umdrucke/05400/umdruck-20-05418.pdf"
       ],
       "shortCitation": "(Schleswig-Holsteinischer Landtag, 2025c)",
-      "note": "Haushaltsansätze, keine tatsächlichen Ausgaben; beide inkl. Betrieb und Weiterentwicklung."
+      "note": "Haushaltsansätze, keine tatsächlichen Ausgaben; beide inkl. Betrieb und Weiterentwicklung. Zugriff laut aktualisiertem Paper: PDF-Text und Seitenbild geprüft."
     },
     {
       "id": "Q53",
@@ -526,7 +556,7 @@
         "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2026/cds/260903_zusammenarbeit_mv_souveraenitaet"
       ],
       "shortCitation": "(Land Schleswig-Holstein, 2026e)",
-      "note": "Kooperationsmeldung; kein Wirksamkeitsnachweis."
+      "note": "Kooperationsmeldung; kein Wirksamkeitsnachweis. Zugriff laut aktualisiertem Paper: Indexierter Auszug; Direktabruf nicht gelungen."
     },
     {
       "id": "Q54",
@@ -536,7 +566,7 @@
         "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2026/III/260922_cds_zusammenarbeit_thueringen"
       ],
       "shortCitation": "(Land Schleswig-Holstein, 2026g)",
-      "note": "Kooperationsmeldung; kein Wirksamkeitsnachweis."
+      "note": "Kooperationsmeldung; kein Wirksamkeitsnachweis. Zugriff laut aktualisiertem Paper: Indexierter Auszug."
     },
     {
       "id": "Q55",
@@ -547,58 +577,90 @@
         "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/reports-and-guidelines"
       ],
       "shortCitation": "(Europäische Kommission, Open Source Observatory, 2026)",
-      "note": "Im Paper anhand von Übersichten ausgewertet."
+      "note": "Im Paper anhand von Übersichten ausgewertet. Zugriff laut aktualisiertem Paper: Übersicht, Handbuchvolltext nicht ausgewertet."
     },
     {
       "id": "Q56",
-      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "category": "Ergänzende Primärquellen und Originalstudie (Dezember 2026)",
+      "reference": "Popa, A. / Staatskanzlei Schleswig-Holstein. (2026, bis 22. Dezember erhalten). Schriftliche Antwort auf die Expertenanfrage vom 16. Dezember 2026 zur Open-Source-Transformation in Schleswig-Holstein [Persönliche Kommunikation, vier Fragen].",
+      "urls": [],
+      "shortCitation": "(Popa / Staatskanzlei Schleswig-Holstein, persönliche Kommunikation, 2026)",
+      "note": "Institutionelle Selbstauskunft, keine unabhängige Evaluation; stützt einzelne Befunde, validiert sie nicht. Nicht öffentlich zugänglich. Datierung nach Eingang im Projekt, da der übermittelte E-Mail-Text keinen Zeitstempel enthält. Fundstellen nach Antwort 1–4. Nach APA 7 sonst nur im Text belegt, hier zur Nachvollziehbarkeit im Register."
+    },
+    {
+      "id": "Q57",
+      "category": "Ergänzende Primärquellen und Originalstudie (Dezember 2026)",
+      "reference": "Beckendorf, N. (2026, 12. November laut Dateiname). Offene Innovation: Zehn Jahre Open Source in Schleswig-Holstein – unser Weg in vier Stufen [Foliensatz, 10 Seiten; Leitung OSPO SH].",
+      "urls": [],
+      "shortCitation": "(Beckendorf, 2026)",
+      "note": "Von der Staatskanzlei mit der Antwort bereitgestellt (Datei 20261112_OffeneInnovation_offenSH-1.pdf); nicht öffentlich verlinkt. Selbstdarstellung des OSPO. Fundstellen nach Foliennummer."
+    },
+    {
+      "id": "Q58",
+      "category": "Ergänzende Primärquellen und Originalstudie (Dezember 2026)",
+      "reference": "Gebauer, F. (2026, 24. November laut Dateiname). Schleswig-Holsteins Digital Souveräner Arbeitsplatz [Foliensatz, 9 Seiten; Gesamtprogrammleiter DSAP, Staatskanzlei SH].",
+      "urls": [],
+      "shortCitation": "(Gebauer, 2026)",
+      "note": "Von der Staatskanzlei mit der Antwort bereitgestellt (Datei 2026-11-24 DSAP SH.pdf); nicht öffentlich verlinkt. Programmstatus November 2026 aus Sicht der Programmleitung; Kennzahlen unterschiedlich definiert. Fundstellen nach Foliennummer."
+    },
+    {
+      "id": "Q59",
+      "category": "Ergänzende Primärquellen und Originalstudie (Dezember 2026)",
+      "reference": "boy | Strategie und Kommunikation GmbH. (2026). Fokus Mensch: Prozessorientierte Untersuchung der Open-Source-Umstellung in der schleswig-holsteinischen Landesverwaltung [Whitepaper, 15 Seiten].",
+      "urls": [],
+      "shortCitation": "(boy | Strategie und Kommunikation GmbH, 2026)",
+      "note": "Original-Whitepaper, von der Staatskanzlei bereitgestellt; nicht öffentlich verlinkt. Auftragsstudie von Univention, Nextcloud, Heinlein/OpenTalk/OpenCloud und Open-Xchange (Impressum). Freiwillige Online-Befragung, 2.771 vollständige von 4.110 Antworten, Rücklauf 9,24 %; Methodik S. 23. Fundstellen nach gedruckter Seitenzählung."
+    },
+    {
+      "id": "Q60",
+      "category": "Weitere Belege der App (nicht im aktualisierten Paper)",
+      "reference": "Cooper, R. G. (1990). Stage-gate systems: A new tool for managing new products. Business Horizons, 33(3), 44–54.",
+      "urls": [
+        "https://doi.org/10.1016/0007-6813(90)90040-I"
+      ],
+      "shortCitation": "(Cooper, 1990)",
+      "note": "Im aktualisierten Paper nicht mehr im Literaturverzeichnis; dort ist von allgemeiner Stage-Gate-Logik die Rede. Grundlage der Stage-Gate-Logik; konkreter Blueprint ist eigene konzeptionelle Ableitung."
+    },
+    {
+      "id": "Q61",
+      "category": "Weitere Belege der App (nicht im aktualisierten Paper)",
       "reference": "Schleswig-Holsteinischer Landtag. (2026c, 3. Dezember). Entwurf eines Gesetzes zur Beschleunigung der Digitalisierung: Bericht und Beschlussempfehlung (Drucksache 20/5030).",
       "urls": [
         "https://sh.parlamente.org/drucksache/20/5030",
         "https://e-lissh.landtag.ltsh.de/infothek/wahl20/drucks/05000/drucksache-20-05030.pdf"
       ],
       "shortCitation": "(Schleswig-Holsteinischer Landtag, 2026c)",
-      "note": "Beschlussempfehlung, nicht endgültiger Gesetzesbeschluss."
+      "note": "Bis zum Recherchestand 17.12.2026 als Q56 geführt. Im aktualisierten Paper nicht mehr enthalten; in der App beibehalten, weil die Angaben weiterhin dokumentiert sind. Beschlussempfehlung, nicht endgültiger Gesetzesbeschluss. Das aktualisierte Paper bezeichnet den Rechtsstand nach dem Digitalisierungsbeschleunigungsgesetz als zu prüfen (Q43)."
     },
     {
-      "id": "Q57",
-      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "id": "Q62",
+      "category": "Weitere Belege der App (nicht im aktualisierten Paper)",
       "reference": "Schleswig-Holsteinischer Landtag. (2026a). Entwurf eines Gesetzes zur Beschleunigung der Digitalisierung (Digitalisierungsbeschleunigungsgesetz; Drucksache 20/4202).",
       "urls": [
         "https://www.landtag.ltsh.de/infothek/wahl20/drucks/04200/drucksache-20-04202.pdf"
       ],
       "shortCitation": "(Schleswig-Holsteinischer Landtag, 2026a)",
-      "note": "Gesetzentwurf, nicht geltendes Recht."
+      "note": "Bis zum Recherchestand 17.12.2026 als Q57 geführt. Im aktualisierten Paper nicht mehr enthalten; in der App beibehalten, weil die Angaben weiterhin dokumentiert sind. Gesetzentwurf, nicht geltendes Recht."
     },
     {
-      "id": "Q58",
-      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "id": "Q63",
+      "category": "Weitere Belege der App (nicht im aktualisierten Paper)",
       "reference": "Schleswig-Holsteinischer Landtag. (2026b, 5. Januar). Microsoft Office in der Landesverwaltung: Deinstallation, Neu-Lizenzierungsrate und Weiterentwicklung von Open Source Lösungen (Drucksache 20/3911), S. 2, 5.",
       "urls": [
         "https://www.landtag.ltsh.de/infothek/wahl20/drucks/03900/drucksache-20-03911.pdf"
       ],
       "shortCitation": "(Schleswig-Holsteinischer Landtag, 2026b)",
-      "note": "5.042 im Oktober 2025; alle späteren Werte sind damalige Planwerte."
+      "note": "Bis zum Recherchestand 17.12.2026 als Q58 geführt. Im aktualisierten Paper nicht mehr enthalten; in der App beibehalten, weil die Angaben weiterhin dokumentiert sind. 5.042 im Oktober 2025; alle späteren Werte sind damalige Planwerte."
     },
     {
-      "id": "Q59",
-      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "id": "Q64",
+      "category": "Weitere Belege der App (nicht im aktualisierten Paper)",
       "reference": "Land Schleswig-Holstein. (2026a). Digitalstrategie Schleswig-Holstein 2026: Digitale Verwaltung. Gesellschaftliche Wirkung. S. 70.",
       "urls": [
         "https://transparenz.schleswig-holstein.de/dataset/a3d36fe5-ac75-4802-820e-ca21155faa8e/resource/77348203-5e32-43de-b189-331b4f97bc4c/download/digitalstrategiesh2026.pdf"
       ],
       "shortCitation": "(Land Schleswig-Holstein, 2026a)",
-      "note": "Digitalstrategie 2026; geplante Steuerungsstruktur, keine Wirkungsevaluation."
-    },
-    {
-      "id": "Q60",
-      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
-      "reference": "Cooper, R. G. (1990). Stage-gate systems: A new tool for managing new products. Business Horizons, 33(3), 44–54.",
-      "urls": [
-        "https://doi.org/10.1016/0007-6813(90)90040-I"
-      ],
-      "shortCitation": "(Cooper, 1990)",
-      "note": "Grundlage der Stage-Gate-Logik; konkreter Blueprint ist eigene konzeptionelle Ableitung."
+      "note": "Bis zum Recherchestand 17.12.2026 als Q59 geführt. Im aktualisierten Paper nicht mehr enthalten; in der App beibehalten, weil die Angaben weiterhin dokumentiert sind. Digitalstrategie 2026 im Transparenzportal; geplante Steuerungsstruktur, keine Wirkungsevaluation."
     }
   ]
 }
